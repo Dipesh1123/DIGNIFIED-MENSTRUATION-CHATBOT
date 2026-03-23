@@ -1,5 +1,6 @@
 
 import React, { useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import ChatInterface from './components/ChatInterface';
 import DignityVoiceAgent from './components/DignityVoiceAgent';
 
@@ -60,6 +61,7 @@ const App: React.FC = () => {
           )}
         </main>
       </div>
+      <Analytics />
     </div>
   );
 };
